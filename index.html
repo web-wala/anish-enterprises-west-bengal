@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anish Enterprises — Supplier, Exporter & Wholesaler | Rice, Electrical & Agro Products, West Bengal</title>
+<meta name="description" content="Anish Enterprises, West Bengal — Supplier, Exporter & Wholesaler. Premium rice (all varieties), MCB & electrical products, agro products (pulses, spices, oil seeds). Serving locally, supplying globally. Bulk enquiry WhatsApp par karein.">
+<style>
+:root{--bg:#f3f1ea;--ink:#16233f;--muted:#55627a;--line:#d8d5c6;--accent:#c9a227;--accent2:#16233f;--headbg:#16233f;--headtext:#ffffff;--radius:8px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.topbar{position:sticky;top:0;z-index:50;background:var(--headbg);color:var(--headtext);display:flex;align-items:center;justify-content:space-between;padding:12px 16px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.brand{font-size:20px;font-weight:800;letter-spacing:.3px}
+.brand small{display:block;font-size:11px;font-weight:500;opacity:.75;letter-spacing:1px;text-transform:uppercase}
+.topbtns{display:flex;gap:8px;align-items:center}
+.callbtn{background:var(--accent);color:#16233f;padding:8px 14px;border-radius:var(--radius);font-weight:700;font-size:14px}
+.cartbtn{position:relative;background:#fff;color:var(--ink);border:1px solid var(--line);padding:8px 14px;border-radius:var(--radius);font-weight:700;font-size:14px;cursor:pointer}
+.cartcount{position:absolute;top:-8px;right:-8px;background:#dc2626;color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero img.heroimg{width:100%;height:360px;object-fit:cover}
+.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,.82));display:flex;flex-direction:column;justify-content:flex-end;padding:22px 18px}
+.hero h1{font-size:32px;line-height:1.15;margin:6px 0}
+.hero p.sub{font-size:15px;opacity:.95;max-width:600px}
+.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:5px 11px;border-radius:20px;font-size:13px;font-weight:600}
+.herobtns{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:var(--radius);font-weight:800;font-size:15px;text-align:center}
+.btn-wa{background:#25D366;color:#fff}
+.btn-call{background:#fff;color:var(--ink)}
+.notice{background:#fffbeb;border-left:5px solid var(--accent);color:#713f12;padding:12px 16px;margin:14px 16px;border-radius:8px;font-size:14px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px 120px}
+.sec{margin-top:32px}
+.sec h2{font-size:24px;margin-bottom:4px}
+.sec p.lead{color:var(--muted);font-size:15px;margin-bottom:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{border:1.5px solid var(--line);background:#fff;padding:8px 15px;border-radius:30px;font-size:14px;font-weight:700;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#16233f}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:170px;object-fit:cover}
+.card .body{padding:12px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:15px;line-height:1.3}
+.card .spec{font-size:12.5px;color:var(--muted);margin:4px 0 8px}
+.price{font-size:16px;font-weight:800;color:var(--accent2)}
+.price small{display:block;font-size:11px;color:#92400e;font-weight:600}
+.addbtn{margin-top:auto;background:var(--accent);color:#16233f;border:0;padding:10px;border-radius:10px;font-weight:800;font-size:14px;cursor:pointer;width:100%}
+.addbtn.incart{background:#16a34a;color:#fff}
+.qtyrow{display:none;margin-top:8px;align-items:center;justify-content:space-between}
+.qtyrow.show{display:flex}
+.qtyrow button{width:34px;height:34px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-size:18px;font-weight:800;cursor:pointer}
+.qtyrow span{font-weight:800;font-size:16px}
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.trust{grid-template-columns:repeat(4,1fr)}}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
+.tcard .ic{font-size:28px}
+.tcard h3{font-size:15px;margin:6px 0 2px}
+.tcard p{font-size:13px;color:var(--muted)}
+.formcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.formcard label{display:block;font-weight:700;font-size:14px;margin:12px 0 4px}
+.formcard input,.formcard select,.formcard textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:8px;font-size:15px;font-family:inherit}
+.formcard textarea{min-height:90px;resize:vertical}
+.submitbtn{margin-top:16px;width:100%;background:#25D366;color:#fff;border:0;padding:14px;border-radius:10px;font-weight:800;font-size:16px;cursor:pointer}
+.contactbox{background:var(--headbg);color:#fff;border-radius:var(--radius);padding:20px;margin-top:32px}
+.contactbox h2{font-size:22px;margin-bottom:10px}
+.contactbox p{font-size:15px;opacity:.92;margin:5px 0}
+.contactbox a{color:#fcd34d;font-weight:700}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px 40px}
+.drawer{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:100;display:none}
+.drawer.open{display:block}
+.panel{position:fixed;right:0;top:0;bottom:0;width:min(380px,92vw);background:#fff;z-index:101;padding:18px;overflow-y:auto;box-shadow:-4px 0 20px rgba(0,0,0,.25)}
+.panel h2{font-size:20px;margin-bottom:4px}
+.panel .close{float:right;background:none;border:0;font-size:24px;cursor:pointer}
+.citem{display:flex;gap:10px;border-bottom:1px solid var(--line);padding:10px 0;align-items:center}
+.citem img{width:56px;height:56px;object-fit:cover;border-radius:8px}
+.citem .ci{flex:1}
+.citem h4{font-size:14px}
+.citem .cq{display:flex;gap:8px;align-items:center;margin-top:4px}
+.citem .cq button{width:28px;height:28px;border-radius:6px;border:1.5px solid var(--line);background:#fff;font-weight:800;cursor:pointer}
+.orderbtn{width:100%;background:#25D366;color:#fff;border:0;padding:14px;border-radius:10px;font-weight:800;font-size:16px;cursor:pointer;margin-top:14px}
+.clearbtn{width:100%;background:none;border:0;color:#dc2626;font-weight:700;padding:10px;cursor:pointer}
+.wafloat{position:fixed;right:16px;bottom:16px;z-index:60;background:#25D366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">ANISH ENTERPRISES<small>Supplier • Exporter • Wholesaler</small></div>
+  <div class="topbtns">
+    <a class="callbtn" href="tel:+919748499185">📞 Call</a>
+    <button class="cartbtn" onclick="openCart()">🧺 Enquiry List <span class="cartcount" id="cartCount">0</span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="heroimg" src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=1600&q=80" alt="Anish Enterprises — West Bengal, serving India and international markets">
+  <div class="overlay">
+    <div class="pillrow"><span class="pill">🌍 Serving India &amp; International Markets</span><span class="pill">⭐ Trust • Quality • Growth</span><span class="pill">🤝 Building Relationships, Delivering Excellence</span></div>
+    <h1>Anish Enterprises</h1>
+    <p class="sub">Supplier, Exporter &amp; Wholesaler — West Bengal, India. Premium quality rice, MCB &amp; electrical products, aur agro products. Serving locally, supplying globally — quality you can trust, service you can rely on.</p>
+    <div class="herobtns">
+      <a class="btn btn-wa" href="https://wa.me/919748499185?text=Namaste!%20Main%20Anish%20Enterprises%20ki%20website%20se%20bulk%20enquiry%20karna%20chahta%2Fchahti%20hoon." target="_blank">💬 WhatsApp par Enquiry Karein</a>
+      <a class="btn btn-call" href="tel:+919748499185">📞 97484 99185</a>
+    </div>
+  </div>
+</section>
+
+<div class="notice">📦 <b>Bulk / B2B orders only.</b> Saare products par price enquiry par milega — product chunein, quantity daalein aur WhatsApp par bhej dein.</div>
+
+<div class="wrap">
+
+  <section class="sec">
+    <h2>Our Products</h2>
+    <p class="lead">Rice, electrical aur agro products — ek hi jagah se bulk supply.</p>
+    <div class="chips" id="catChips">
+      <span class="chip on" data-cat="all">Sabhi</span>
+      <span class="chip" data-cat="rice">Rice</span>
+      <span class="chip" data-cat="electrical">Electrical</span>
+      <span class="chip" data-cat="agro">Agro Products</span>
+      <span class="chip" data-cat="export">Export Supplies</span>
+    </div>
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Hum Kyun?</h2>
+    <p class="lead">Delivering quality, building trust.</p>
+    <div class="trust">
+      <div class="tcard"><div class="ic">⭐</div><h3>Trust</h3><p>Har deal mein bharosa</p></div>
+      <div class="tcard"><div class="ic">✅</div><h3>Quality</h3><p>Quality-checked products</p></div>
+      <div class="tcard"><div class="ic">📈</div><h3>Growth</h3><p>Saath mein badhte hain</p></div>
+      <div class="tcard"><div class="ic">🌍</div><h3>Global Supply</h3><p>India aur international markets</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Bulk Enquiry Form</h2>
+    <p class="lead">Form bharein — aapki enquiry seedha WhatsApp par jayegi.</p>
+    <div class="formcard">
+      <label for="fName">Aapka Naam / Company *</label>
+      <input id="fName" type="text" placeholder="Apna naam ya company likhein">
+      <label for="fPhone">Phone / WhatsApp Number *</label>
+      <input id="fPhone" type="tel" placeholder="Apna number likhein">
+      <label for="fProduct">Product Category *</label>
+      <select id="fProduct">
+        <option>Rice (Premium Quality, All Varieties)</option>
+        <option>MCB &amp; Electrical Products</option>
+        <option>Agro Products — Pulses</option>
+        <option>Agro Products — Spices</option>
+        <option>Agro Products — Oil Seeds</option>
+        <option>Other Export Supplies</option>
+      </select>
+      <label for="fQty">Quantity (approx.)</label>
+      <input id="fQty" type="text" placeholder="e.g. 100 bags / 5 MT">
+      <label for="fDest">Destination</label>
+      <input id="fDest" type="text" placeholder="e.g. Kolkata / Dubai">
+      <label for="fMsg">Message</label>
+      <textarea id="fMsg" placeholder="Koi khaas requirement ho to likhein..."></textarea>
+      <button class="submitbtn" onclick="submitForm()">💬 WhatsApp par Enquiry Bhejein</button>
+    </div>
+  </section>
+
+  <section class="contactbox">
+    <h2>Contact Karein</h2>
+    <p>📍 West Bengal, India – 712409</p>
+    <p>📞 <a href="tel:+919748499185">97484 99185</a></p>
+    <p>✉️ <a href="mailto:adakanish89@gmail.com">adakanish89@gmail.com</a></p>
+    <p>💬 <a href="https://wa.me/919748499185" target="_blank">WhatsApp: +91 97484 99185</a></p>
+    <p>🌍 Serving India &amp; International Markets</p>
+  </section>
+
+</div>
+
+<footer>
+  Anish Enterprises — Trust • Quality • Growth | West Bengal, India<br>
+  Demo website by Web Wala, Gaya
+</footer>
+
+<a class="wafloat" href="https://wa.me/919748499185?text=Namaste!%20Main%20Anish%20Enterprises%20ki%20website%20se%20bulk%20enquiry%20karna%20chahta%2Fchahti%20hoon." target="_blank" aria-label="WhatsApp">💬</a>
+
+<div class="drawer" id="drawer" onclick="closeCart()"></div>
+<div class="panel" id="panel" style="display:none">
+  <button class="close" onclick="closeCart()">×</button>
+  <h2>🧺 Enquiry List</h2>
+  <p style="color:#55627a;font-size:13px">Price enquiry par milega — list WhatsApp par bhej dein.</p>
+  <div id="cartItems"></div>
+  <button class="orderbtn" onclick="orderWhatsApp()">💬 WhatsApp par Enquiry Bhejein</button>
+  <button class="clearbtn" onclick="clearCart()">List saaf karein</button>
+</div>
+
+<script>
+var WA='919748499185';
+var PRODUCTS=[
+{id:1,name:'Premium Rice — All Varieties',spec:'Premium quality rice, saari varieties • Bulk supply',cat:'rice',img:'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80'},
+{id:2,name:'MCB (Miniature Circuit Breaker)',spec:'Wide range — SP, DP, TP, FP • Bulk supply',cat:'electrical',img:'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80'},
+{id:3,name:'Electrical Products',spec:'MCB, isolators, RCCB & more — wide range',cat:'electrical',img:'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80'},
+{id:4,name:'Pulses (Dal)',spec:'Agro products — bulk quantity',cat:'agro',img:'https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80'},
+{id:5,name:'Spices (Masale)',spec:'Indian spices — bulk supply',cat:'agro',img:'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80'},
+{id:6,name:'Oil Seeds',spec:'Tilhan — oil seeds, bulk quantity',cat:'agro',img:'https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=80'},
+{id:7,name:'Other Export Supplies',spec:'Various quality products — enquiry par',cat:'export',img:'https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=800&q=80'}
+];
+var cart={};
+function renderProducts(cat){
+  var g=document.getElementById('productGrid');g.innerHTML='';
+  PRODUCTS.filter(function(p){return cat==='all'||p.cat===cat}).forEach(function(p){
+    var q=cart[p.id]||0;
+    var d=document.createElement('div');d.className='card';
+    d.innerHTML='<img src="'+p.img+'" alt="'+p.name+'" loading="lazy"><div class="body"><h3>'+p.name+'</h3><div class="spec">'+p.spec+'</div><div class="price">Price on Enquiry<small>Bulk rate — WhatsApp par poochhein</small></div><button class="addbtn'+(q>0?' incart':'')+'" onclick="addToCart('+p.id+')">'+(q>0?'✓ List mein hai — aur jodein':'＋ Enquiry List mein Jodein')+'</button><div class="qtyrow'+(q>0?' show':'')+'"><button onclick="changeQty('+p.id+',-1)">−</button><span>'+q+' unit</span><button onclick="changeQty('+p.id+',1)">＋</button></div></div>';
+    g.appendChild(d);
+  });
+}
+function updateCount(){var n=0;for(var k in cart)n+=cart[k];document.getElementById('cartCount').textContent=n;}
+function addToCart(id){cart[id]=(cart[id]||0)+1;updateCount();renderProducts(currentCat());renderCart();}
+function changeQty(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];updateCount();renderProducts(currentCat());renderCart();}
+function currentCat(){var c=document.querySelector('.chip.on');return c?c.dataset.cat:'all';}
+document.getElementById('catChips').addEventListener('click',function(e){if(e.target.classList.contains('chip')){document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on')});e.target.classList.add('on');renderProducts(e.target.dataset.cat);}});
+function openCart(){renderCart();document.getElementById('drawer').classList.add('open');document.getElementById('panel').style.display='block';}
+function closeCart(){document.getElementById('drawer').classList.remove('open');document.getElementById('panel').style.display='none';}
+function renderCart(){
+  var box=document.getElementById('cartItems');box.innerHTML='';
+  var keys=Object.keys(cart);
+  if(!keys.length){box.innerHTML='<p style="color:#55627a;padding:14px 0">List khaali hai — upar se product jodein.</p>';return;}
+  keys.forEach(function(k){
+    var p=PRODUCTS.find(function(x){return x.id==k});
+    var d=document.createElement('div');d.className='citem';
+    d.innerHTML='<img src="'+p.img+'" alt=""><div class="ci"><h4>'+p.name+'</h4><div class="cq"><button onclick="changeQty('+p.id+',-1)">−</button><span>'+cart[k]+' unit</span><button onclick="changeQty('+p.id+',1)">＋</button></div></div>';
+    box.appendChild(d);
+  });
+}
+function orderWhatsApp(){
+  var keys=Object.keys(cart);
+  if(!keys.length){alert('Pehle koi product list mein jodein.');return;}
+  var lines=['Namaste! Main Anish Enterprises ki website se bulk enquiry karna chahta/chahti hoon:',''];
+  keys.forEach(function(k){var p=PRODUCTS.find(function(x){return x.id==k});lines.push('• '+p.name+' — '+cart[k]+' unit');});
+  lines.push('','Price aur availability batayein. Dhanyavaad!');
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(lines.join('\n')),'_blank');
+}
+function clearCart(){cart={};updateCount();renderProducts(currentCat());renderCart();}
+function submitForm(){
+  var n=document.getElementById('fName').value.trim();
+  var ph=document.getElementById('fPhone').value.trim();
+  if(!n||!ph){alert('Kripya apna naam aur phone number bharein.');return;}
+  var m='Namaste! Main '+n+' hoon. Anish Enterprises se enquiry hai:\n\nProduct: '+document.getElementById('fProduct').value+'\nQuantity: '+(document.getElementById('fQty').value.trim()||'—')+'\nDestination: '+(document.getElementById('fDest').value.trim()||'—')+'\nPhone: '+ph+'\nMessage: '+(document.getElementById('fMsg').value.trim()||'—');
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank');
+}
+renderProducts('all');
+</script>
+</body>
+</html>
